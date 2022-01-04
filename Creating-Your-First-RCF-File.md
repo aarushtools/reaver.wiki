@@ -28,62 +28,41 @@ You should notice a few things just happened:
 +1 was added to the Downloads and Moves key in the info section:
 
 
-`[Info]
-
-
+```[Info]
 Downloads=1
-
-
-Moves=1`
-
-
+Moves=1
+```
 And 2 new sections, along with 2 keys, was added:
 
 
-`[FileDownloads]
-
-
+```[FileDownloads]
 Download0=https://www.example.com/example.zip
-
-
 [FileMoves]
-
-
-FileMove0=C:\Example\Path\%user%`
-
+FileMove0=C:\Example\Path\%user%
+```
 _(the link will vary depending on what you put in the textbox)_
 
 
 Click the button again. Notice the changes in the file:
 
 
-`[Info]
-
-
+```[Info]
 Downloads=2
+Moves=2
+```
 
-
-Moves=2`
 
 +1 was added to downloads and moves again
 
 
-`[FileDownloads]
-
-
+```[FileDownloads]
 Download0=https://www.example.com/example.zip
-
-
 Download1=https://www.example.com/example.zip
-
-
 [FileMoves]
-
-
 FileMove0=C:\Example\Path\%user%
+FileMove1=C:\Example\Path\%user%
+```
 
-
-FileMove1=C:\Example\Path\%user%` 
 
 Another line was added to the FileDownloads, as well as the FileMoves section
 
