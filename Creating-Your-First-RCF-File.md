@@ -73,7 +73,8 @@ Downloads/Moves/Commands all **start at 0**
 When making downloads/file moves/commands, the general formula is to write:
 
 
-```Download/FileMove/Command[NUMBER]=[LINK HERE]
+```
+Download/FileMove/Command[NUMBER]=[LINK HERE]
 ```
 
 
