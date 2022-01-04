@@ -12,13 +12,10 @@ Create a file that ends with **.RCF**, and then select the file in the menu that
 Since the file was empty, it should now have some code in it:
 
 
-`[Info]
+```[Info]
 Downloads=0
-
-
 Moves=0
-
-CommandsExecuted=0`
+CommandsExecuted=0```
 
 
 RCF files follow INI formatting and commenting.
