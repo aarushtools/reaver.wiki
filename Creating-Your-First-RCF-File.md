@@ -5,11 +5,17 @@ After downloading it, open it. You should see an interface that has 7 buttons to
 ![](https://i.imgur.com/fi4kfDc.png)
 
 
+
+
 To create your first RCF file, click on the **Save/Open File** button.
 Create a file that ends with **.RCF**, and then select the file in the menu that pops up.
 
 
+
+
 Since the file was empty, it should now have some code in it:
+
+
 
 
 `[Info]
