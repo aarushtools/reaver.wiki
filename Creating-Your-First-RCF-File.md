@@ -5,22 +5,20 @@ After downloading it, open it. You should see an interface that has 7 buttons to
 ![](https://i.imgur.com/fi4kfDc.png)
 
 
-
-
 To create your first RCF file, click on the **Save/Open File** button.
 Create a file that ends with **.RCF**, and then select the file in the menu that pops up.
-
-
 
 
 Since the file was empty, it should now have some code in it:
 
 
-
-
 `[Info]
 Downloads=0
+
+
 Moves=0
+
+
 CommandsExecuted=0`
 
 
@@ -34,7 +32,11 @@ You should notice a few things just happened:
 
 
 `[Info]
+
+
 Downloads=1
+
+
 Moves=1`
 
 
@@ -42,8 +44,14 @@ And 2 new sections, along with 2 keys, was added:
 
 
 `[FileDownloads]
+
+
 Download0=https://www.example.com/example.zip
+
+
 [FileMoves]
+
+
 FileMove0=C:\Example\Path\%user%`
 
 _(the link will vary depending on what you put in the textbox)_
@@ -53,17 +61,31 @@ Click the button again. Notice the changes in the file:
 
 
 `[Info]
+
+
 Downloads=2
+
+
 Moves=2`
 
 +1 was added to downloads and moves again
 
 
 `[FileDownloads]
+
+
 Download0=https://www.example.com/example.zip
+
+
 Download1=https://www.example.com/example.zip
+
+
 [FileMoves]
+
+
 FileMove0=C:\Example\Path\%user%
+
+
 FileMove1=C:\Example\Path\%user%` 
 
 Another line was added to the FileDownloads, as well as the FileMoves section
@@ -75,7 +97,7 @@ Downloads/Moves/Commands all **start at 0**
 When making downloads/file moves/commands, the general formula is to write:
 
 
-`Download/FileMove/Command[DOWNLOAD NUMBER]=[LINK HERE]`
+`Download/FileMove/Command[NUMBER]=[LINK HERE]`
 
 
 The interpreter will execute the links based on what number is after the Download key, which is why it is important to put the number after download.
