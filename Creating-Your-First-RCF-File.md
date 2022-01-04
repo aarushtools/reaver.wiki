@@ -15,7 +15,8 @@ Since the file was empty, it should now have some code in it:
 ```[Info]
 Downloads=0
 Moves=0
-CommandsExecuted=0```
+CommandsExecuted=0
+```
 
 
 RCF files follow INI formatting and commenting.
