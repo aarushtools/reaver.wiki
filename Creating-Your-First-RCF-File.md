@@ -93,4 +93,7 @@ The interpreter will look for where it needs to be moved after it is downloaded 
 
 
 ## Variables
-`%user%` - Retrieves the username of the current computer, for use in FileMove commands.
+`%user%` - Retrieves the username of the current computer, for use in FileMove commands. Does not retrieve the full path to the users folder, just the username itself.
+
+
+Does not work in commands - use any batch variable as a substitute, such as `%userprofile%` (this will retrieve the full path to the users folder but can only be used in commands)
