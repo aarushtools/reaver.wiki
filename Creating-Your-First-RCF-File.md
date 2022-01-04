@@ -74,7 +74,7 @@ When making downloads/file moves/commands, the general formula is to write:
 
 
 ```
-Download/FileMove/Command[NUMBER]=[LINK HERE]
+Download/FileMove/Command[NUMBER]=[LINK/PATH/COMMAND HERE]
 ```
 
 
