@@ -25,7 +25,7 @@ And 2 new sections, along with 2 keys, was added:
 `[FileDownloads]
 Download0=https://www.example.com/example.zip
 [FileMoves]
-Download0=C:\Example\Path\%user%` _(the link will vary depending on what you put in the textbox)_
+FileMove0=C:\Example\Path\%user%` _(the link will vary depending on what you put in the textbox)_
 Click the button again. Notice the changes in the file:
 `[Info]
 Downloads=2
@@ -34,8 +34,8 @@ Moves=2` +1 was added to downloads and moves again
 Download0=https://www.example.com/example.zip
 Download1=https://www.example.com/example.zip
 [FileMoves]
-Download0=C:\Example\Path\%user%
-Download1=C:\Example\Path\%user%` Another line was added to the FileDownloads, as well as the FileMoves section
+FileMove0=C:\Example\Path\%user%
+FileMove1=C:\Example\Path\%user%` Another line was added to the FileDownloads, as well as the FileMoves section
 
 Downloads/Moves/Commands all **start at 0**
 
