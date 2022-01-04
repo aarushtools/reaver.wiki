@@ -73,14 +73,14 @@ Downloads/Moves/Commands all **start at 0**
 When making downloads/file moves/commands, the general formula is to write:
 
 
-`Download/FileMove/Command[NUMBER]=[LINK HERE]`
+```Download/FileMove/Command[NUMBER]=[LINK HERE]```
 
 
 The interpreter will execute the links based on what number is after the Download key, which is why it is important to put the number after download.
 It's also important to update the Info section based on how many downloads you have, as well as file moves and commands. This is because it tells the interpreter how many keys it needs to look for.
 
 
-If you click on the commands button, the same thing will happen. Commands will be directly executed using cmd.exe, however each command is executed independently (i.e. you cannot set a variable in one command and use it in another - it must be done in one command using something like the && operator.)
+If you click on the commands button, the same thing will happen. Commands will be directly executed using cmd.exe, however each command is executed independently (i.e. you cannot set a variable in one command and use it in another - it must be done in one command using something like the `&&` operator.)
 
 
 ## Notes
