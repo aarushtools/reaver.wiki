@@ -20,7 +20,7 @@ CommandsExecuted=0
 
 
 RCF files follow INI formatting and commenting.
-Put a link in the textbox above first button.
+Put a link in the textbox above the first button.
 Click on the **Add Download/Move** button.
 You should notice a few things just happened:
 
@@ -35,7 +35,8 @@ Moves=1
 And 2 new sections, along with 2 keys, was added:
 
 
-```[FileDownloads]
+```
+[FileDownloads]
 Download0=https://www.example.com/example.zip
 [FileMoves]
 FileMove0=C:\Example\Path\%user%
@@ -46,7 +47,8 @@ _(the link will vary depending on what you put in the textbox)_
 Click the button again. Notice the changes in the file:
 
 
-```[Info]
+```
+[Info]
 Downloads=2
 Moves=2
 ```
@@ -55,7 +57,8 @@ Moves=2
 +1 was added to downloads and moves again
 
 
-```[FileDownloads]
+```
+[FileDownloads]
 Download0=https://www.example.com/example.zip
 Download1=https://www.example.com/example.zip
 [FileMoves]
